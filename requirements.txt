@@ -13,4 +13,4 @@ sqlparse==0.4.2
 torch==1.9.1+cpu
 torchvision==0.10.1+cpu
 typing-extensions==3.10.0.2
-urllib3==1.26.6
+urllib3==2.6.3
